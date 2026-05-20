@@ -1,0 +1,28 @@
+.grille-produits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.carte-produit {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+  width: 220px;
+  background: #f9f9f9;
+}
+.prix {
+  font-weight: bold;
+  color: #DD0031;
+}
+.rupture {
+  color: red;
+}
+.btn-detail {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 6px 12px;
+  background: #1A1A2E;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+}

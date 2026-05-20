@@ -1,0 +1,19 @@
+<div>
+    <h2>Contactez-nous</h2>
+    <form (ngSubmit)="envoyer()">
+        <div>
+            <input type="text" [(ngModel)]="nom" name="nom" placeholder="Votre nom" required />
+        </div>
+        <div>
+            <input type="email" [(ngModel)]="email" name="email" placeholder="Votre email" required />
+        </div>
+        <div>
+            <textarea [(ngModel)]="message" name="message" placeholder="Votre message" required></textarea>
+        </div>
+        <button type="submit">Envoyer</button>
+    </form>
+    <div class="recherche">
+        <input #searchInput placeholder="Rechercher un produit" />
+        <button (click)="rechercherProduit(searchInput.value)">Rechercher</button>
+    </div>
+</div>
